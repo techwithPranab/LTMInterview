@@ -1,0 +1,93 @@
+  PRANAB PAUL
+ASSOCIATE CONSULTANT
++91-9836027578 pranabpiitk@gmail.com Kolkata 18 Years of experience
+ PROFILE SUMMARY
+Senior Solution Architect with 18 years 10 months of experience in DevOps, Site Reliability Engineering (SRE), Java Full Stack, Github Copilot, Generative AI, and the Life Insurance domain. Expert in leading cross-functional teams and managing large-scale projects to deliver scalable, high-performance technology solutions. Proficient in CI/CD pipeline implementation, infrastructure automation, and cloud technologies to drive system reliability and operational efficiency. Skilled in stakeholder management, strategic planning, and aligning IT initiatives with business goals. Committed to leveraging technical expertise and leadership to optimize service delivery and accelerate digital transformation in complex enterprise environments.
+ KEYSKILLS
+Grafana
+Core Java Hibernate
+Docker
+Maven
+GIT
+Prompt Engineering
+CERTIFICATIONS
+SCJP LOMA 291
+Zabbix
+J2EE
+Spring MVC React.js Node.js generative ai
+Azure DevOps Spring
+AWS
+DevOps CI CD Prometheus Copilot
+ Microsoft certified: Azure Developer Associate (Valid upto 2027)
+Microsoft Certified: Azure AI Fundamental (Valid upto 2027)
+WORK EXPERIENCE
+Associate Consultant - Tata Consultancy Services
+Tata Consultancy Services
+AIGPE Quality Champion Professional Plutonium Standard Credential - Level 5 (Valid upto 2026)
+Microsoft Certified: DevOps Engineer Expert (Valid upto 2027)
+Aug 2007 - Present
+LOMA 281
+  - Lead solution architecture initiatives in Java, AWS, DevOps, Copilot, and Generative AI , delivering scalable, high-performance systems that increased efficiency by 30%.
+- Manage and mentor a large team , fostering collaboration and boosting team productivity , consistently delivering robust, high-quality software solutions.
+- Apply 18+ years of Life Insurance industry expertise to design innovative technology solutions aligned with strategic business goals, enhancing operational efficiency.
+- Collaborate with clients across the USA, Middle East, and Europe , ensuring successful project delivery in diverse, global environments. - Utilize strong customer management and communication skills to build lasting client relationships, effectively translating complex business needs into technical solutions.
+- Have experience in Using Co-pilot and Strong Prompt Engineering. Have experience in Implementing Generative AI
+ PROJECTS
+PacificLife Insurance: DevOps Solution Architect
+18 Months
+ - Designed and developed reusable Custom Azure templates for build and release pipelines, boosting team productivity by 30% through standardized and automated infrastructure deployments.
+- Led end-to-end migration and automation of 10+ Azure DevOps projects, increasing deployment efficiency by 30% and cutting release cycle times by 25%.
+- Architected and optimized scalable Azure DevOps CI/CD pipelines, reducing build times by 25% and enhancing continuous integration
+  
+  and continuous delivery workflows.
+- Diagnosed and resolved complex Azure DevOps issues proactively, decreasing system downtime by 15% and significantly improving platform stability.
+- Developed and implemented comprehensive monitoring dashboards using Zabbix, AppDynamics, and Grafana, improving system visibility and reducing incident response time by 20%.
+- Integrated Azure Key Vault into CI/CD pipelines, enforcing stringent security compliance and governance across multiple environments.
+PacificLife Insurance: Service Delivery Manager Data Operations and Distributed Share Service
+36 Months
+ - Served as Service Delivery Manager for Data Management, Illustration, and Agent Compensation systems, overseeing 10+ applications and delivering critical insurance business solutions.
+- Led end-to-end delivery execution by coordinating cross-functional teams, managing risks, dependencies, and release schedules to ensure timely project completion.
+- Managed business stakeholder relationships to align project objectives with organizational goals and drive effective communication. - Directed a diverse onshore team of 15+ members, providing leadership, performance management, and resource allocation.
+- Estimated staffing requirements to optimize team capacity and meet project demands efficiently.
+- Delivered comprehensive monthly reporting on project status, risks, and key performance metrics to senior management.
+- Implemented proactive risk management and escalation processes, reducing delivery delays by an estimated 20%.
+PacificLife Insurance: Senior Tech Lead in DCM & FieldComp
+12 Months
+ - Led all phases of the Software Development Life Cycle (SDLC) using Agile methodologies, achieving 100% on-time project delivery and enhancing team productivity by 20%.
+- Designed and developed responsive, cross-browser compatible front-end components for the FieldComp application using HTML5, CSS3, and Angular, ensuring seamless integration with Node.js backend services.
+- Created and deployed custom InRule business rules for Secondary Bonus Calculation, enabling multi-environment promotion configurations and improving deployment accuracy by 15%.
+- Engineered and optimized complex Node.js business logic for Secondary Bonus Calculation, increasing calculation accuracy by 25%. - Automated CI/CD pipelines for Node.js and Angular applications on AWS EC2, reducing deployment time by 40% and improving release efficiency.
+- Monitored application performance and system logs using AWS CloudWatch, proactively identifying and resolving issues to maintain optimal system stability.
+PacificLife Insurance: Senior Tech Lead GENIUS Application Support and Maintenance
+16 Months
+ - Directed end-to-end Software Development Life Cycle (SDLC) phases using Agile methodologies, accelerating iterative delivery and enhancing process efficiency, resulting in a 25% increase in project velocity.
+- Developed responsive front-end modules with HTML5, CSS3, and Angular for the In Force Summary Screen in the CSA Automation project, boosting user engagement and interface functionality by 20%.
+- Engineered scalable backend services to optimize MQ data processing, improving data throughput and system performance by 30%.
+- Designed and implemented underwriting rules, including Age-Face Amount criteria, enhancing risk assessment accuracy by 15% through comprehensive end-to-end development.
+- Led and mentored an offshore development team, ensuring on-time delivery of project milestones and increasing team productivity and collaboration by 25%.
+MetLife Insurance: Claims and Underwritting Project
+60 Months
+ - Developed an automated batch processing system to manage claims across multiple regulatory platforms, increasing processing speed by 30% and improving operational efficiency.
+- Utilized Spring Batch, Hibernate, and SQL Server to architect scalable, robust, and fault-tolerant batch processing solutions.
+- Engineered a scalable Spring Batch framework with automated error handling and reprocessing features, reducing manual interventions by 40% and minimizing system downtime.
+- Created complex SQL stored procedures to enforce adjudication rules, enhancing claim evaluation accuracy and decreasing errors by 25%.
+- Designed and implemented user interface screens for adjudication workflows using Struts, integrating advanced validation logic to ensure data integrity and optimize user experience.
+MetLife Insurance: Claim Illustration System
+60 Months
+ - Developed scalable and maintainable backend systems using Spring and Hibernate frameworks, enhancing system robustness and performance.
+- Improved UI responsiveness and increased user engagement by implementing Adobe Flex 3.0 for dynamic front-end interfaces.
+- Engineered an online/offline Illustration System for Individual Life Insurance products, increasing accuracy and user satisfaction by 30%. - Deployed and configured enterprise applications in IBM WebSphere production environments, ensuring 99.9% system uptime and seamless system integration.
+
+ - Designed and implemented a scalable Product Administration Module, accelerating new product launches across multiple territories and reducing time-to-market by 20%.
+- Collaborated directly with clients onsite in Dubai, UAE, to gather comprehensive requirements and deliver customized, client-focused solutions.
+AIG Insurance: Claims Web Portal
+24 Months
+ Developed a comprehensive web application to automate end-to-end Auto Claim Submission, increasing process efficiency by 30% and reducing manual errors.
+- Engineered responsive UI pages and robust backend framework using Java, enhancing application performance and improving user experience.
+- Created dynamic UI components with Adobe 3.0, integrating front-end interfaces seamlessly with backend systems to maintain data consistency and reliability.
+- Designed and implemented static web pages utilizing Documentum Web Publishing Tool, applying XML and XSLT technologies to streamline content management processes.
+- Deployed production code on WebSphere and Documentum Web Publishing platforms, ensuring system high availability, stability, and optimal performance.
+- Executed all phases of the Software Development Life Cycle (SDLC) following Agile methodology, enabling timely project delivery and continuous iterative enhancements.
+ADDITIONAL INFORMATION
+Languages: English, Hindi, Bengali
+  
